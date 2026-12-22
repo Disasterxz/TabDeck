@@ -51,6 +51,7 @@ It comes in two parts that work together:
 - CPU, GPU, RAM, disk, network and ping with live charts.
 - **Connected peripherals**: controllers with battery level, headsets, speakers, mics, keyboards and mice, USB drives, cameras and Bluetooth.
 - Processes grouped by app.
+- A dedicated **Peripherals** page, grouped by type, with battery, free space and connection type. You can turn connect/disconnect alerts on or off.
 
 **Productivity**
 - App launchers, a PC file browser, calendar, notes and clipboard history (password-manager copies are ignored).
@@ -91,7 +92,7 @@ See the screenshots in the [Spanish README](README.md#capturas).
 - **Mirror** your screen and control the PC by touch.
 - **Extend**: Windows sees the tablet as a second display. This needs the free [Virtual Display Driver](https://github.com/VirtualDrivers/Virtual-Display-Driver/releases/latest), plus one click on *Prepare* in TabDeck's settings.
 - Touch, **touchpad** or **keyboard** input, and quality presets from smooth to sharp.
-- Requires **FFmpeg** (`winget install Gyan.FFmpeg`; TabDeck finds it automatically) and Windows 8 or newer.
+- Needs **FFmpeg**: TabDeck **downloads it with one click** (about 100 MB, only once), from the PC settings or from the tablet. Requires Windows 8 or newer.
 
 ## Settings backup (`.tabdeck`)
 - Saves everything in one `.tabdeck` file. **Double-click** it to restore, or open it on a new PC to move TabDeck there.
@@ -99,9 +100,11 @@ See the screenshots in the [Spanish README](README.md#capturas).
 - An automatic backup is saved before every update and before every restore.
 
 ## Updates
-- The PC program and the tablet app must be **the same version**.
-- If the app is older, the tablet offers **Update now** and gets the new version from the PC.
-- To update the PC program, install the new release over the old one. Your settings are kept.
+**TabDeck updates itself, on the PC and on the tablet.**
+- The Windows program checks for new releases at startup and every 6 hours.
+- It downloads the new version, verifies its SHA-256, backs up your settings and installs silently, then restarts. It never does this while you are using monitor mode.
+- Then it updates the tablet app too: by itself over USB, or with a single **Update** tap over Wi-Fi.
+- Both must always be the same version. You can turn automatic updates off in *Settings → Updates*.
 
 ## Compatibility
 

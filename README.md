@@ -72,6 +72,7 @@ Son dos piezas que trabajan juntas:
 - CPU, GPU, RAM, disco, red y ping, con gráficas en tiempo real.
 - **Periféricos conectados**: mandos (con batería), audífonos, bocinas, micrófonos, teclado y mouse, memorias USB, cámaras y dispositivos Bluetooth.
 - Lista de **procesos** agrupados por aplicación, con su consumo de CPU, memoria, disco, GPU y energía.
+- Página propia de **Periféricos**, agrupados (mandos, audio, teclado y mouse, almacenamiento y otros), con batería, espacio libre y tipo de conexión. Se activa en *Páginas*, y en *Ajustes* eliges si la tablet avisa al conectar o desconectar algo y si la tarjeta sale también en *Sistema*.
 
 ### Productividad
 - **Apps**: lanzadores de los programas que elijas.
@@ -107,6 +108,9 @@ Son dos piezas que trabajan juntas:
   <tr>
     <td><img src="docs/sistema.png" alt="Rendimiento y periféricos"><br><sub><b>Sistema</b>: rendimiento en tiempo real y periféricos.</sub></td>
     <td><img src="docs/procesos.png" alt="Procesos"><br><sub><b>Procesos</b>: qué está consumiendo tu PC.</sub></td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="docs/perifericos.png" alt="Periféricos conectados"><br><sub><b>Periféricos</b>: mandos, audio, teclado y mouse, memorias USB y más.</sub></td>
   </tr>
   <tr>
     <td><img src="docs/aod.png" alt="Modo siempre encendida"><br><sub><b>Modo AOD</b>: reloj neón con efecto bokeh y música.</sub></td>
@@ -181,7 +185,7 @@ Con un toque en el icono de monitor de la tablet:
 - **Control**: tocar como pantalla táctil, usar la tablet como **touchpad** o usar el **teclado de la tablet** para escribir en la PC.
 - **Calidad**: Automática, Ahorro, Fluidez, Equilibrada o Nitidez. A menor calidad, más fluidez.
 
-> El modo monitor usa **FFmpeg** para capturar la pantalla con la tarjeta de video (NVIDIA, AMD o Intel). Si no lo tienes, instálalo una vez con `winget install Gyan.FFmpeg`; TabDeck lo encuentra solo. Requiere Windows 8 o más nuevo.
+> El modo monitor usa **FFmpeg** para capturar la pantalla con la tarjeta de video (NVIDIA, AMD o Intel). Si no lo tienes, TabDeck lo **descarga solo con un botón**, desde la PC (*Ajustes → Tablet como monitor → Descargar FFmpeg*) o desde la tablet la primera vez que abres el modo monitor. Son unos 100 MB y se descargan una sola vez. Requiere Windows 8 o más nuevo.
 
 ---
 
@@ -199,9 +203,15 @@ Guarda **todo** en un solo archivo `.tabdeck`: páginas, apariencia, fondos, Dec
 
 ## Actualizaciones
 
-- El programa de la PC y la app de la tablet **siempre deben tener la misma versión**. Si no coinciden, la tablet lo avisa y no funciona hasta actualizar.
-- Si la app de la tablet es más vieja, toca **Actualizar la app ahora**: la PC le manda la versión nueva y Android pide confirmar.
-- Para actualizar el programa de la PC, descarga el instalador nuevo de [Releases](https://github.com/Disasterxz/TabDeck/releases/latest) e instálalo encima. Tus ajustes se conservan, y antes se guarda una copia automática.
+TabDeck **se actualiza solo, en la PC y en la tablet**:
+
+1. El programa de Windows revisa si hay versión nueva al abrirse y cada 6 horas.
+2. Si la hay, la descarga, comprueba que el archivo sea idéntico al publicado (SHA-256), guarda una copia de tus ajustes y se instala sin preguntar. Se cierra y se vuelve a abrir en un minuto. Nunca lo hace mientras usas el modo monitor.
+3. En cuanto la PC tiene la versión nueva, **actualiza la app de la tablet**:
+   - **por cable**: sola, sin tocar nada;
+   - **por Wi-Fi**: la tablet abre el aviso de Android y solo tocas **Actualizar**.
+
+El programa de la PC y la app de la tablet **siempre deben tener la misma versión**; si no coinciden, la tablet lo avisa hasta que se actualicen. Puedes apagar la actualización automática, buscar una versión a mano o instalarla en *Ajustes → Actualizaciones*.
 
 ---
 
