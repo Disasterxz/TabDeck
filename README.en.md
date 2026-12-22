@@ -51,7 +51,12 @@ It comes in two parts that work together:
 - CPU, GPU, RAM, disk, network and ping with live charts.
 - **Connected peripherals**: controllers with battery level, headsets, speakers, mics, keyboards and mice, USB drives, cameras and Bluetooth.
 - Processes grouped by app.
-- A dedicated **Peripherals** page, grouped by type, with battery, free space and connection type. You can turn connect/disconnect alerts on or off.
+- A dedicated **Peripherals** page, grouped by type, with battery, free space and connection type. It updates **instantly** when something is plugged in or removed. You can turn connect/disconnect alerts on or off.
+
+**No-PC mode (smart display)**
+- When the PC is off or away, the tablet switches to a smart-display mode and hides everything that needs the PC.
+- Big clock, local **weather** with hourly forecast, multiple **timers**, **alarms** with repeat days, **stopwatch**, a **checklist** and a **calendar**. Night mode dims the screen.
+- It goes back to TabDeck on its own as soon as the PC is reachable again.
 
 **Productivity**
 - App launchers, a PC file browser, calendar, notes and clipboard history (password-manager copies are ignored).

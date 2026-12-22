@@ -72,7 +72,7 @@ Son dos piezas que trabajan juntas:
 - CPU, GPU, RAM, disco, red y ping, con gráficas en tiempo real.
 - **Periféricos conectados**: mandos (con batería), audífonos, bocinas, micrófonos, teclado y mouse, memorias USB, cámaras y dispositivos Bluetooth.
 - Lista de **procesos** agrupados por aplicación, con su consumo de CPU, memoria, disco, GPU y energía.
-- Página propia de **Periféricos**, agrupados (mandos, audio, teclado y mouse, almacenamiento y otros), con batería, espacio libre y tipo de conexión. Se activa en *Páginas*, y en *Ajustes* eliges si la tablet avisa al conectar o desconectar algo y si la tarjeta sale también en *Sistema*.
+- Página propia de **Periféricos**, agrupados (mandos, audio, teclado y mouse, almacenamiento y otros), con batería, espacio libre y tipo de conexión. Se actualiza **al instante** al conectar o desconectar algo; si un aparato va con cable o Windows no reporta su pila, lo dice. Se activa en *Páginas*, y en *Ajustes* eliges si la tablet avisa al conectar o desconectar algo y si la tarjeta sale también en *Sistema*.
 
 ### Productividad
 - **Apps**: lanzadores de los programas que elijas.
@@ -85,6 +85,12 @@ Son dos piezas que trabajan juntas:
 - Pantalla negra con un reloj tenue para dejar la tablet encendida sin gastar.
 - 12 temas (neón, analógico, órbita, retro, terminal y más) y 9 efectos (aurora, estrellas, lluvia, bokeh y más).
 - Controles de música en la misma pantalla.
+
+### Modo sin PC (como una pantalla inteligente)
+- Si la computadora está apagada o lejos, la tablet no se queda en blanco: pasa sola a un modo de **pantalla inteligente** y oculta todo lo que necesita la PC (música, deck, juegos, sistema).
+- Reloj grande, **clima** de tu ciudad con pronóstico por hora, **temporizadores** (varios a la vez), **alarmas** con días y repetición, **cronómetro** con vueltas, **lista** de pendientes o súper y **calendario**.
+- Modo noche que baja el brillo al mínimo.
+- En cuanto la PC vuelve a estar disponible, la tablet regresa sola a TabDeck. Las alarmas y listas se guardan en la tablet.
 
 ### Personalización total
 - **Fondos**: predeterminados, animados, patrones, degradados, color sólido o tu propia foto.
@@ -111,6 +117,9 @@ Son dos piezas que trabajan juntas:
   </tr>
   <tr>
     <td colspan="2"><img src="docs/perifericos.png" alt="Periféricos conectados"><br><sub><b>Periféricos</b>: mandos, audio, teclado y mouse, memorias USB y más.</sub></td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="docs/sin-pc.png" alt="Modo sin PC"><br><sub><b>Modo sin PC</b>: reloj, clima, temporizadores, alarmas y lista cuando la computadora no está.</sub></td>
   </tr>
   <tr>
     <td><img src="docs/aod.png" alt="Modo siempre encendida"><br><sub><b>Modo AOD</b>: reloj neón con efecto bokeh y música.</sub></td>
