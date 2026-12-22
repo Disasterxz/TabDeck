@@ -83,8 +83,9 @@ Son dos piezas que trabajan juntas:
 
 ### Modo siempre encendida (AOD)
 - Pantalla negra con un reloj tenue para dejar la tablet encendida sin gastar.
-- 12 temas (neón, analógico, órbita, retro, terminal y más) y 9 efectos (aurora, estrellas, lluvia, bokeh y más).
-- Controles de música en la misma pantalla.
+- 16 temas (Pixel, Póster, Cápsula, Luz de borde, neón, analógico, órbita, retro, terminal y más) y 9 efectos (aurora, estrellas, lluvia, bokeh y más).
+- Música en una cápsula con la portada en disco, anillo de avance y ecualizador, con sus controles.
+- Fecha y pila de la tablet a la vista; el contenido se mueve un poco cada minuto para no marcar la pantalla.
 
 ### Modo sin PC (como una pantalla inteligente)
 - En cuanto la computadora se apaga o se desconecta, la tablet cambia **al instante** a un modo de pantalla inteligente y oculta todo lo que necesita la PC (deck, juegos, sistema). Cuando la PC vuelve, regresa sola a TabDeck.
@@ -126,7 +127,7 @@ Son dos piezas que trabajan juntas:
     <td colspan="2"><img src="docs/sin-pc.png" alt="Modo sin PC"><br><sub><b>Modo sin PC</b>: reloj, clima, música, alarmas y lista cuando la computadora no está.</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/aod.png" alt="Modo siempre encendida"><br><sub><b>Modo AOD</b>: reloj neón con efecto bokeh y música.</sub></td>
+    <td><img src="docs/aod.png" alt="Modo siempre encendida"><br><sub><b>Modo AOD</b>: tema Cápsula con aurora y música.</sub></td>
     <td><img src="docs/pc-apariencia.png" alt="Editor de apariencia en la PC"><br><sub><b>En la PC</b>: editor de apariencia con vista previa en vivo.</sub></td>
   </tr>
   <tr>

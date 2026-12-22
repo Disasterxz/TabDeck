@@ -66,7 +66,7 @@ It comes in two parts that work together:
 - On-screen messages sent from the PC, with style, icon and sound.
 
 **Always-on display (AOD)**
-- 12 themes and 9 effects, with music controls on the same screen.
+- 16 themes (including Pixel, Poster, Capsule and Edge light) and 9 effects; music capsule with a spinning disc, progress ring and controls; tablet battery at a glance.
 
 **Full customization**
 - Backgrounds: animated, patterns, gradients or your own photo.
