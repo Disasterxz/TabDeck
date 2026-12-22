@@ -62,7 +62,7 @@ It comes in two parts that work together:
 
 **Productivity**
 - App launchers, a PC file browser, calendar, notes and clipboard history (password-manager copies are ignored).
-- AI agent status (Claude Code and Antigravity).
+- Status of your AI coding agents while they work.
 - On-screen messages sent from the PC, with style, icon and sound.
 
 **Always-on display (AOD)**

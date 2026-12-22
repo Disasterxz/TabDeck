@@ -78,7 +78,7 @@ Son dos piezas que trabajan juntas:
 - **Apps**: lanzadores de los programas que elijas.
 - **Archivos**: explora las carpetas y discos de la PC. Puedes ver fotos, videos y texto, descargarlos a la tablet o abrirlos en la PC.
 - **Calendario** con eventos, **notas** y **portapapeles**: lo que copias en la PC aparece en la tablet. Las contraseñas que copian los gestores de contraseñas no se guardan.
-- **Agentes de IA**: estado de Claude Code y Antigravity mientras trabajan. Se puede ocultar.
+- **Agentes de IA**: estado de tus agentes de programación mientras trabajan. Se puede ocultar.
 - **Mensajes a la pantalla**: desde la PC mandas avisos a la tablet con estilo, icono y sonido. Por ejemplo, «la comida está lista».
 
 ### Modo siempre encendida (AOD)
