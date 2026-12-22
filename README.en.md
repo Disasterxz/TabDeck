@@ -54,9 +54,11 @@ It comes in two parts that work together:
 - A dedicated **Peripherals** page, grouped by type, with battery, free space and connection type. It updates **instantly** when something is plugged in or removed. You can turn connect/disconnect alerts on or off.
 
 **No-PC mode (smart display)**
-- When the PC is off or away, the tablet switches to a smart-display mode and hides everything that needs the PC.
-- Big clock, local **weather** with hourly forecast, multiple **timers**, **alarms** with repeat days, **stopwatch**, a **checklist** and a **calendar**. Night mode dims the screen.
-- It goes back to TabDeck on its own as soon as the PC is reachable again.
+- The moment the PC turns off or disconnects, the tablet switches to a smart-display mode and hides everything that needs the PC. It goes back to TabDeck on its own when the PC returns.
+- Clock in 9 styles (including analog and spelled out in words), date that opens a calendar with reminders, weather by hour or day.
+- Music: control what plays in Spotify, YouTube Music, Apple Music, Amazon Music and more, or play the music stored on the tablet.
+- Alarms with repeat days and 4 tones, plus a checklist.
+- Full customization: 9 themes, accent color, gradient, solid, animated or **your own photo** backgrounds, fonts, card styles, a clock-only layout and scheduled night mode.
 
 **Productivity**
 - App launchers, a PC file browser, calendar, notes and clipboard history (password-manager copies are ignored).

@@ -87,10 +87,14 @@ Son dos piezas que trabajan juntas:
 - Controles de música en la misma pantalla.
 
 ### Modo sin PC (como una pantalla inteligente)
-- Si la computadora está apagada o lejos, la tablet no se queda en blanco: pasa sola a un modo de **pantalla inteligente** y oculta todo lo que necesita la PC (música, deck, juegos, sistema).
-- Reloj grande, **clima** de tu ciudad con pronóstico por hora, **temporizadores** (varios a la vez), **alarmas** con días y repetición, **cronómetro** con vueltas, **lista** de pendientes o súper y **calendario**.
-- Modo noche que baja el brillo al mínimo.
-- En cuanto la PC vuelve a estar disponible, la tablet regresa sola a TabDeck. Las alarmas y listas se guardan en la tablet.
+- En cuanto la computadora se apaga o se desconecta, la tablet cambia **al instante** a un modo de pantalla inteligente y oculta todo lo que necesita la PC (deck, juegos, sistema). Cuando la PC vuelve, regresa sola a TabDeck.
+- **Reloj** con 9 estilos (clásico, grueso, neón, contorno, degradado, apilado, retro, analógico y en palabras: *«Son las diez y cuarto de la noche»*), 12 o 24 horas, segundos y tamaño.
+- **Fecha** en varios formatos; al tocarla se abre el **calendario** con recordatorios por día.
+- **Clima** de tu ciudad: próximas horas o próximos días, en °C o °F.
+- **Música**: controla lo que suena en Spotify, YouTube Music, Apple Music, Amazon Music, Deezer, Tidal, SoundCloud o YouTube (portada, pausa, siguiente, avance y volumen), ábrelas desde ahí, o reproduce **la música guardada en la tablet**.
+- **Alarmas** con días, repetición y 4 sonidos, y una **lista** para el súper o pendientes.
+- **Personalización**: 9 temas (incluye dos claros), color de acento, fondos degradados, de color, animados (aurora, estrellas, ondas, lava) o **tu propia foto**, tipo de letra, estilo de tarjetas, esquinas, diseño «Solo reloj» y modo noche automático por horario.
+- Si conectas la tablet por cable, la PC le da sola los permisos de música; sin cable, la app los pide una vez.
 
 ### Personalización total
 - **Fondos**: predeterminados, animados, patrones, degradados, color sólido o tu propia foto.
@@ -119,7 +123,7 @@ Son dos piezas que trabajan juntas:
     <td colspan="2"><img src="docs/perifericos.png" alt="Periféricos conectados"><br><sub><b>Periféricos</b>: mandos, audio, teclado y mouse, memorias USB y más.</sub></td>
   </tr>
   <tr>
-    <td colspan="2"><img src="docs/sin-pc.png" alt="Modo sin PC"><br><sub><b>Modo sin PC</b>: reloj, clima, temporizadores, alarmas y lista cuando la computadora no está.</sub></td>
+    <td colspan="2"><img src="docs/sin-pc.png" alt="Modo sin PC"><br><sub><b>Modo sin PC</b>: reloj, clima, música, alarmas y lista cuando la computadora no está.</sub></td>
   </tr>
   <tr>
     <td><img src="docs/aod.png" alt="Modo siempre encendida"><br><sub><b>Modo AOD</b>: reloj neón con efecto bokeh y música.</sub></td>
@@ -219,6 +223,7 @@ TabDeck **se actualiza solo, en la PC y en la tablet**:
 3. En cuanto la PC tiene la versión nueva, **actualiza la app de la tablet**:
    - **por cable**: sola, sin tocar nada;
    - **por Wi-Fi**: la tablet abre el aviso de Android y solo tocas **Actualizar**.
+4. **Sin la PC**: la app de la tablet también busca versiones nuevas en GitHub cada pocas horas, comprueba la huella del archivo y se actualiza sola (en algunas tablets Android pide confirmar una vez).
 
 El programa de la PC y la app de la tablet **siempre deben tener la misma versión**; si no coinciden, la tablet lo avisa hasta que se actualicen. Puedes apagar la actualización automática, buscar una versión a mano o instalarla en *Ajustes → Actualizaciones*.
 
