@@ -43,11 +43,12 @@ It comes in two parts that work together:
 - Games from **Steam, Epic Games, GOG Galaxy, Heroic, Xbox (XboxGames folder) and LaunchBox** in one place.
 - Detects **emulators** (RetroArch, Dolphin, PCSX2, DuckStation, RPCS3, PPSSPP, Cemu, Ryujinx, Yuzu, Citra, melonDS, xemu, Xenia, MAME and more), the games in their playlists, and loose games in folders like `D:\Juegos` or `C:\Games`.
 - **Your whole Steam library**: filter *Installed / Whole library*. Games you don't have installed are marked. Tap one and the tablet asks whether to install it, then shows progress, speed and time left. Other stores show installed games only.
-- Per-game shortcut keys that also work in full-screen games, in-game chat typed on the tablet, plus Steam friends and chat.
+- Per-game shortcut keys that also work in full-screen games, in-game chat typed on the tablet, plus Steam friends and chat with photos, links and game invites you can join on the PC.
 
 **Stream Deck–style Deck**
 - A button grid with tabs.
-- Buttons open apps or websites, send key combos, control media and volume, or drive **OBS Studio** (record, stream, pause, replay buffer, virtual camera and more).
+- Buttons open apps or websites, send key combos, control media and volume, or drive **OBS Studio** (record, stream, pause, replay buffer, virtual camera and more). OBS buttons only show while OBS is open.
+- A **tools gallery** with 76 ready-made buttons (Windows shortcuts, apps, editing, browser, calls, Game Bar, Steam, NVIDIA, AMD, media and OBS).
 
 **System**
 - CPU, GPU, RAM, disk, network and ping with live charts.

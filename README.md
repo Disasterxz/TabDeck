@@ -63,12 +63,14 @@ Son dos piezas que trabajan juntas:
 - Portadas, horas jugadas y la fecha en que jugaste por última vez. Un toque abre el juego. Si dejas presionado, ves más opciones.
 - **Toda tu biblioteca de Steam**: filtro *Instalados / Toda mi biblioteca*. Los juegos que no tienes instalados salen marcados. Al tocar uno, la tablet te pregunta si quieres instalarlo y te muestra el avance, la velocidad y el tiempo restante. Las demás plataformas muestran solo lo instalado.
 - **Atajos del juego**: botones con las teclas del juego que tengas abierto, también con el juego a pantalla completa. El chat que escribes en la tablet se envía al juego.
-- **Amigos y chat de Steam**: ve quién está conectado y a qué juega, y contesta mensajes desde la tablet.
+- **Amigos y chat de Steam**: ve quién está conectado y a qué juega, y contesta mensajes desde la tablet. Las fotos y los enlaces del chat se ven, y las fotos se pueden copiar, descargar o abrir en la PC. Las invitaciones a partidas traen un botón para unirte en la PC.
 
 ### Deck tipo Stream Deck
 - Cuadrícula de botones con varias pestañas.
 - Cada botón puede abrir programas o páginas, mandar combinaciones de teclas, controlar la música y el volumen, o manejar **OBS Studio** (grabar, transmitir, pausar, repetición, cámara virtual y más).
 - Iconos, colores y nombres personalizados desde la PC.
+- **Galería de herramientas**: 76 botones listos para agregar con un toque (atajos de Windows, programas, edición, navegador, llamadas, Game Bar, Steam, NVIDIA, AMD, música y OBS).
+- Los botones de OBS solo aparecen cuando OBS está abierto.
 
 ### Sistema y procesos
 - CPU, GPU, RAM, disco, red y ping, con gráficas en tiempo real.
@@ -81,6 +83,7 @@ Son dos piezas que trabajan juntas:
 - **Archivos**: explora las carpetas y discos de la PC. Puedes ver fotos, videos y texto, descargarlos a la tablet o abrirlos en la PC.
 - **Calendario** con eventos, **notas** y **portapapeles**: lo que copias en la PC aparece en la tablet, y las imágenes se pueden descargar o copiar al portapapeles de la tablet. Las contraseñas que copian los gestores de contraseñas no se guardan.
 - **Agentes de IA**: estado de tus agentes de programación mientras trabajan: sesiones, último mensaje, uso de contexto, actividad y subagentes. Opcionalmente, respondes desde la tablet los permisos que pide Claude Code. Se puede ocultar.
+- **Avisos** (como «Imagen copiada»): salen abajo al centro o en la esquina que elijas en *Ajustes*.
 - **Mensajes a la pantalla**: desde la PC mandas avisos a la tablet con estilo, icono y sonido. Por ejemplo, «la comida está lista».
 
 ### Modo siempre encendida (AOD)
