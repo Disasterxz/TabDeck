@@ -51,6 +51,7 @@ Son dos piezas que trabajan juntas:
 - Si suenan varias apps a la vez, eliges cuál controlar.
 - **Cola de reproducción de Spotify**: ve lo que sigue y salta a cualquier canción. Para esto conectas tu cuenta con una app de desarrollador gratuita de Spotify, y elegir canción requiere Premium.
 - Estilos de portada: redondeada, círculo, vinilo o CD que gira, Polaroid, inclinada 3D y con resplandor.
+- **El sonido de la PC en la tablet**: eliges dónde suena (**PC**, **Solo tablet** o **Ambos**). En *Solo tablet* la PC se queda en silencio y recupera su volumen al terminar. También al revés: lo que suena en la tablet sale por los parlantes de la PC (app de Android 10 o superior).
 
 ### Volumen y brillo
 - Volumen de la PC con botones de 1 % y deslizador de 5 %. Al llegar a 0 se silencia de verdad.
@@ -60,7 +61,8 @@ Son dos piezas que trabajan juntas:
 - Junta en un solo lugar los juegos de **Steam, Epic Games, GOG Galaxy, Heroic, Xbox (carpeta XboxGames) y LaunchBox**.
 - Detecta **emuladores** (RetroArch, Dolphin, PCSX2, DuckStation, RPCS3, PPSSPP, Cemu, Ryujinx, Yuzu, Citra, melonDS, xemu, Xenia, MAME y otros), los juegos de sus listas y juegos sueltos en carpetas como `D:\Juegos` o `C:\Games`.
 - Portadas, horas jugadas y la fecha en que jugaste por última vez. Un toque abre el juego. Si dejas presionado, ves más opciones.
-- **Atajos del juego**: botones con las teclas del juego que tengas abierto.
+- **Toda tu biblioteca de Steam**: filtro *Instalados / Toda mi biblioteca*. Los juegos que no tienes instalados salen marcados. Al tocar uno, la tablet te pregunta si quieres instalarlo y te muestra el avance, la velocidad y el tiempo restante. Las demás plataformas muestran solo lo instalado.
+- **Atajos del juego**: botones con las teclas del juego que tengas abierto, también con el juego a pantalla completa. El chat que escribes en la tablet se envía al juego.
 - **Amigos y chat de Steam**: ve quién está conectado y a qué juega, y contesta mensajes desde la tablet.
 
 ### Deck tipo Stream Deck
@@ -71,14 +73,14 @@ Son dos piezas que trabajan juntas:
 ### Sistema y procesos
 - CPU, GPU, RAM, disco, red y ping, con gráficas en tiempo real.
 - **Periféricos conectados**: mandos (con batería), audífonos, bocinas, micrófonos, teclado y mouse, memorias USB, cámaras y dispositivos Bluetooth.
-- Lista de **procesos** agrupados por aplicación, con su consumo de CPU, memoria, disco, GPU y energía.
-- Página propia de **Periféricos**, agrupados (mandos, audio, teclado y mouse, almacenamiento y otros), con batería, espacio libre y tipo de conexión. Se actualiza **al instante** al conectar o desconectar algo; si un aparato va con cable o Windows no reporta su pila, lo dice. Se activa en *Páginas*, y en *Ajustes* eliges si la tablet avisa al conectar o desconectar algo y si la tarjeta sale también en *Sistema*.
+- Lista de **procesos** agrupados por aplicación, con su consumo de CPU, memoria, disco, GPU y energía. Mantén presionada una app para traerla al frente, minimizarla, cerrarla, reiniciarla, pausarla, forzar su cierre, abrir su ubicación o cambiar su prioridad. Los procesos de Windows están protegidos.
+- Página propia de **Periféricos**, agrupados (mandos, audio, teclado y mouse, almacenamiento y otros), con batería, espacio libre y tipo de conexión. Se actualiza **al instante** al conectar o desconectar algo; si un aparato va con cable o Windows no reporta su pila, lo dice. Avisa cuando la batería está baja, cambia la salida de audio y el micrófono de la PC, expulsa memorias USB, prueba la vibración del mando y guarda el historial de lo que conectas. Se activa en *Páginas*, y en *Ajustes* eliges si la tablet avisa al conectar o desconectar algo y si la tarjeta sale también en *Sistema*.
 
 ### Productividad
-- **Apps**: lanzadores de los programas que elijas.
+- **Apps**: lanzadores de los programas que elijas. Los agregas desde la tablet: programas instalados, apps de la Tienda o las que tienes abiertas, y las que instalaste hace poco salen marcadas como nuevas. Mantén presionada una app para renombrarla, moverla o quitarla.
 - **Archivos**: explora las carpetas y discos de la PC. Puedes ver fotos, videos y texto, descargarlos a la tablet o abrirlos en la PC.
-- **Calendario** con eventos, **notas** y **portapapeles**: lo que copias en la PC aparece en la tablet. Las contraseñas que copian los gestores de contraseñas no se guardan.
-- **Agentes de IA**: estado de tus agentes de programación mientras trabajan. Se puede ocultar.
+- **Calendario** con eventos, **notas** y **portapapeles**: lo que copias en la PC aparece en la tablet, y las imágenes se pueden descargar o copiar al portapapeles de la tablet. Las contraseñas que copian los gestores de contraseñas no se guardan.
+- **Agentes de IA**: estado de tus agentes de programación mientras trabajan: sesiones, último mensaje, uso de contexto, actividad y subagentes. Opcionalmente, respondes desde la tablet los permisos que pide Claude Code. Se puede ocultar.
 - **Mensajes a la pantalla**: desde la PC mandas avisos a la tablet con estilo, icono y sonido. Por ejemplo, «la comida está lista».
 
 ### Modo siempre encendida (AOD)

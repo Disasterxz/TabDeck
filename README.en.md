@@ -37,11 +37,13 @@ It comes in two parts that work together:
 **Volume and brightness**
 - PC volume in 1 % steps on the buttons and 5 % on the slider. 0 truly mutes.
 - Screen brightness on laptops and supported monitors.
+- **PC sound on the tablet**: choose where it plays (**PC**, **Tablet only** or **Both**). In *Tablet only* the PC goes silent and gets its volume back when you stop. It also works the other way: what plays on the tablet comes out of the PC speakers (Android 10 or later).
 
 **Games**
 - Games from **Steam, Epic Games, GOG Galaxy, Heroic, Xbox (XboxGames folder) and LaunchBox** in one place.
 - Detects **emulators** (RetroArch, Dolphin, PCSX2, DuckStation, RPCS3, PPSSPP, Cemu, Ryujinx, Yuzu, Citra, melonDS, xemu, Xenia, MAME and more), the games in their playlists, and loose games in folders like `D:\Juegos` or `C:\Games`.
-- Per-game shortcut keys, plus Steam friends and chat.
+- **Your whole Steam library**: filter *Installed / Whole library*. Games you don't have installed are marked. Tap one and the tablet asks whether to install it, then shows progress, speed and time left. Other stores show installed games only.
+- Per-game shortcut keys that also work in full-screen games, in-game chat typed on the tablet, plus Steam friends and chat.
 
 **Stream Deck–style Deck**
 - A button grid with tabs.
@@ -50,8 +52,8 @@ It comes in two parts that work together:
 **System**
 - CPU, GPU, RAM, disk, network and ping with live charts.
 - **Connected peripherals**: controllers with battery level, headsets, speakers, mics, keyboards and mice, USB drives, cameras and Bluetooth.
-- Processes grouped by app.
-- A dedicated **Peripherals** page, grouped by type, with battery, free space and connection type. It updates **instantly** when something is plugged in or removed. You can turn connect/disconnect alerts on or off.
+- Processes grouped by app. Long-press an app to bring it to the front, minimize, close, restart, pause, force-quit, open its file location or change its priority. Windows processes are protected.
+- A dedicated **Peripherals** page, grouped by type, with battery, free space and connection type. It updates **instantly** when something is plugged in or removed. You can turn connect/disconnect alerts on or off. It warns about low battery, switches the PC's audio output and mic, ejects USB drives, tests controller rumble and keeps a history of what you plug in.
 
 **No-PC mode (smart display)**
 - The moment the PC turns off or disconnects, the tablet switches to a smart-display mode and hides everything that needs the PC. It goes back to TabDeck on its own when the PC returns.
@@ -61,8 +63,8 @@ It comes in two parts that work together:
 - Full customization: 9 themes, accent color, gradient, solid, animated or **your own photo** backgrounds, fonts, card styles, a clock-only layout and scheduled night mode.
 
 **Productivity**
-- App launchers, a PC file browser, calendar, notes and clipboard history (password-manager copies are ignored).
-- Status of your AI coding agents while they work.
+- App launchers you add from the tablet (installed programs, Store apps or apps that are open; recently installed ones are marked as new), a PC file browser, calendar, notes and clipboard history. Images copied on the PC can be downloaded or copied to the tablet's clipboard (password-manager copies are ignored).
+- Your AI coding agents while they work: sessions, last message, context use, activity and subagents. Optionally, answer Claude Code's permission prompts from the tablet.
 - On-screen messages sent from the PC, with style, icon and sound.
 
 **Always-on display (AOD)**
